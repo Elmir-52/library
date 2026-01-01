@@ -1,0 +1,27 @@
+{
+  "name": "book-app",
+  "version": "1.0.0",
+  "description": "Cool book app",
+  "main": "app.js",
+  "type": "module",
+  "scripts": {
+    "start": "live-server",
+    "build": "rollup -c --watch"
+  },
+  "keywords": [
+    "books"
+  ],
+  "author": "Elmir Karaev",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^9.31.0",
+    "@rollup/plugin-node-resolve": "^16.0.1",
+    "eslint": "^9.31.0",
+    "globals": "^16.3.0",
+    "rollup": "^4.45.1",
+    "rollup-plugin-import-css": "^4.0.1"
+  },
+  "dependencies": {
+    "on-change": "^5.0.1"
+  }
+}
