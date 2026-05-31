@@ -33,7 +33,7 @@ export default function Card({ content }: CardProps) {
             if (favorites && setFavorites) {
                 const newFavorites = [...favorites, content];
                 setFavorites(newFavorites);
-                localStorage.setItem('FAVORITES_BOOKS', JSON.stringify(favorites));
+                localStorage.setItem('FAVORITES_BOOKS', JSON.stringify(newFavorites));
             }
         }
 

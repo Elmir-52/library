@@ -24,7 +24,7 @@ export default function BookDetailsSection() {
             if (favorites && setFavorites && bookDetails) {
                 const newFavorites = [...favorites, bookDetails];
                 setFavorites(newFavorites);
-                localStorage.setItem('FAVORITES_BOOKS', JSON.stringify(favorites));
+                localStorage.setItem('FAVORITES_BOOKS', JSON.stringify(newFavorites));
             }
         }
 
